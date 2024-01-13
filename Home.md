@@ -1,4 +1,4 @@
-# #Bienvenida
+# Bienvenida
 Este framework está hecho con mucho cariño para mis estudiantes en udemy, es el manual definitivo con el cual vamos a acompañar las clases.  Si durante el curso en video hago referencia al material, lo mas seguro es que se encuentre acá.
 
 En esta sección te explicaremos y dejaremos anotaciones sobre los temas que desarrollaremos a lo largo de este curso.
@@ -10,7 +10,7 @@ Si es tu primera vez, puedes continuar igualmente pero promete que vas a detener
 
 ***
 
-### #Tools que necesitaremos:
+### Tools que necesitaremos:
 
 -	Java 11 : https://www.oracle.com/java/technologies/downloads/#java11
 -	Maven : https://maven.apache.org/download.cgi 
