@@ -27,6 +27,25 @@ https://chocolatey.org/install#individual
 
 ***
 
+### Skeleton con Maven Archetype
+
+Cuando hablamos de Skeleton nos referimos a la estructura básica que tendrá nuestro framework, algo con lo que podamos empezar. En esta ocasión decidí empezar a usar Maven Archetype, con el cual podemos decirle a Maven que nos baje desde su repositorio una estructura basica de framework con la que podamos empezar a desarrollar.
+
+Anota estos parámetros van a ser útiles más adelante:
+
+`<groupId>udemy.test</groupId>`
+`<artifactId>udemy.cucumber</artifactId>`
+`<version>1.0-SNAPSHOT</version>`
+`<packaging>jar</packaging>`
+`<name>udemy.test.framework</name>`
+
+`--------`
+`<groupId>io.cucumber</groupId>`
+`<artifactId>cucumber-bom</artifactId>`
+`<version>7.11.0</version>`
+
+
+
 ![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/275d5fd7-936f-44d5-89ba-0a4e7da5edd5)
 
 
