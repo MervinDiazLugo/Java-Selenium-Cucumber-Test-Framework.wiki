@@ -9,6 +9,7 @@ También un poco de control de versiones, en este caso usaremos git para gestion
 Si es tu primera vez, puedes continuar igualmente pero promete que vas a detenerte, para internalizar algunos conceptos y buscar un poco de información extra para complementar. No te preocupes, lo vas a lograr.
 
 ***
+## Primeros Pasos:
 
 ### Tools que necesitaremos:
 
