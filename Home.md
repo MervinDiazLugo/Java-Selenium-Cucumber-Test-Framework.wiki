@@ -31,14 +31,6 @@ https://chocolatey.org/install#individual
 
 Cuando hablamos de Skeleton nos referimos a la estructura básica que tendrá nuestro framework, algo con lo que podamos empezar. En esta ocasión decidí empezar a usar Maven Archetype, con el cual podemos decirle a Maven que nos baje desde su repositorio una estructura basica de framework con la que podamos empezar a desarrollar.
 
-Anota estos parámetros van a ser útiles más adelante:
-
-* groupId = udemy.test
-* artifactId = udemy.cucumber 
-* version = 1.0-SNAPSHOT
-* name = udemy.test.framework
-* io.cucumber version =7.11.0
-
 
 ### Pasos para instalar el Skeleton con Maven Archetype.
 
@@ -76,6 +68,38 @@ en este punto debe verse así, hasta ahora el projecto de **io.cucumber** es el 
 ![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/056343d2-e4d1-46b2-9961-8230f1279435)
 
 
+3. En este punto toca elegir o parametrizar la version de nuestro framework:
+Anota estos parámetros van a ser útiles más adelante:
+
+* io.cucumber version = 7.11.0 (71)
+* groupId = udemy.test
+* artifactId = udemy.cucumber 
+* version = 1.0-SNAPSHOT
+* name = udemy.test.framework
+
+Ejemplo:
+La version de io.cucumber es 7.11.0 -> la cual esta en la posición 71
+
+![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/d0c6f09e-4c30-463f-9d54-e80a425905c3)
+
+Al finalizar, nos pedirá aceptar y creara el skeleton en la ruta que establecimos.
+
+![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/017baa8b-9d63-4136-b441-9ca0ada92689)
+
+Solo queda abrirlo con intellij para comenzar a trabajar:
+
+![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/eb985471-7c05-4289-82b2-f0696c94e728)
+
+Sencillo no?
+
+
+
+
+
+
+
+
+***
 
 ![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/275d5fd7-936f-44d5-89ba-0a4e7da5edd5)
 
