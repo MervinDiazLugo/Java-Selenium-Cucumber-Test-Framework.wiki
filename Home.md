@@ -24,7 +24,7 @@ Si es tu primera vez, puedes continuar igualmente pero promete que vas a detener
 Pueden instalar la mayoría de estas herramientas casi automáticamente usando chocolatey.
 https://chocolatey.org/install#individual
 
-
+**Aclaro que durante el curso dedicaremos un par de clases para explicar cada una de las herramientas.**
 ***
 
 ### Skeleton con Maven Archetype
@@ -33,16 +33,47 @@ Cuando hablamos de Skeleton nos referimos a la estructura básica que tendrá nu
 
 Anota estos parámetros van a ser útiles más adelante:
 
-`<groupId>udemy.test</groupId>`
-`<artifactId>udemy.cucumber</artifactId>`
-`<version>1.0-SNAPSHOT</version>`
-`<packaging>jar</packaging>`
-`<name>udemy.test.framework</name>`
+* groupId = udemy.test
+* artifactId = udemy.cucumber 
+* version = 1.0-SNAPSHOT
+* name = udemy.test.framework
+* io.cucumber version =7.11.0
 
-`--------`
-`<groupId>io.cucumber</groupId>`
-`<artifactId>cucumber-bom</artifactId>`
-`<version>7.11.0</version>`
+
+### Pasos para instalar el Skeleton con Maven Archetype.
+
+Para esto debes tener configurado maven en tu sistema operativo, en este punto esto ya se debe haber realizado en una clase anterior.
+
+Primero debes crear una ruta donde vas a trabajar con tu framework y ábrela desde el terminal, entonces:
+
+0. Abre la consola (CMD / powershell / bash) y escribe cd y la ruta. por ejemplo:
+
+`cd C:\ ` --> moverse disco C:\
+
+`mkdir udemy.testFramework` --> crear una carpeta en disco  C:\
+
+`cd udemy.testFramework` --> moverse a la carpeta udemy.testFramework
+
+debe verse mas o menos asi:
+
+![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/8abc5b8b-0033-4ced-9f07-05ef81ea4d48)
+
+**Continuamos:**
+
+1.  y escribe o pega:
+
+`mvn archetype:generate`
+
+* La consola te debe devolver algo como:
+
+`Choose a number or apply filter (format: [groupId:]artifactId, case sensitive contains):`
+
+2. Escribe:
+Cucumber
+
+en este punto debe verse así, hasta ahora el projecto de **io.cucumber** es el numero 13:
+
+![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/056343d2-e4d1-46b2-9961-8230f1279435)
 
 
 
