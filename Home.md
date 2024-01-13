@@ -8,6 +8,8 @@ Es necesario que entiendas un poco de lógica de programación y/o Java como tal
 También un poco de control de versiones, en este caso usaremos git para gestionar el framework.
 Si es tu primera vez, puedes continuar igualmente pero promete que vas a detenerte, para internalizar algunos conceptos y buscar un poco de información extra para complementar. No te preocupes, lo vas a lograr.
 
+***
+
 ### #Tools que necesitaremos:
 
 -	Java 11 : https://www.oracle.com/java/technologies/downloads/#java11
@@ -15,14 +17,19 @@ Si es tu primera vez, puedes continuar igualmente pero promete que vas a detener
 -	Intellij (Community Edition) yo estoy utilizando la versión 2021.3.3, pero puedes usar la que te haga sentir mas cómodo. https://www.jetbrains.com/es-es/idea/download/download-thanks.html?platform=windows&code=IIC
 -	Git
 
+***
+
 ### Truco:
 
 Pueden instalar la mayoría de estas herramientas casi automáticamente usando chocolatey.
 https://chocolatey.org/install#individual
 
 
+***
 
-![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/e49695b9-120a-4dac-b5e0-3053a190acc6)
+![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/275d5fd7-936f-44d5-89ba-0a4e7da5edd5)
+
+
 
 
 
