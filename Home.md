@@ -90,20 +90,6 @@ Solo queda abrirlo con intellij para comenzar a trabajar:
 
 ![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/eb985471-7c05-4289-82b2-f0696c94e728)
 
-Sencillo no?
-
-
-
-
-
-
-
-
-***
-
-![image](https://github.com/MervinDiazLugo/Java-Selenium-Cucumber-Test-Framework/assets/13653183/275d5fd7-936f-44d5-89ba-0a4e7da5edd5)
-
-
-
+**Sencillo no?**
 
 
